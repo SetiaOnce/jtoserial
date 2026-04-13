@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    html, body {
+        width: 160px;
+        height: 32px;
+        font-family: Tahoma, sans-serif;
+        overflow: hidden;
+        background: black;
+        color: white;
+        font-family: Tahoma, sans-serif;
+        font-size: 11.5px;
+        font-weight: bold;
+        line-height: 0.85;         /* Lebih rapat lagi */
+    }
+
+    body {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        padding: 0;                /* Full rapat */
+        padding-right: 0.1;                /* Full rapat */
+        padding-left: 0.1;                /* Full rapat */
+        gap: 0;                    /* Hilangkan jarak antar baris */
+    }
+
+    .row {
+      display: flex;
+      justify-content: space-between;
+      white-space: nowrap;
+    }
+    .red { color: #e62c20; }
+    .yellow { color: #eba163; }
+  </style>
+</head>
+<body>
+    <div class="row">
+        <span id="plat_nomor"></span>
+        <span class="red">JBI: <span id="jbi">0</span> KG</span>
+    </div>
+    <div class="row">
+        <span>BERAT: <span id="berat">0</span> KG</span>
+        <span class="red" id="tilang"></span>
+    </div>
+    <div class="row">
+        <span class="yellow">
+            LEBIH: <span id="berat_lebih">0</span> KG <span id="persentase">0</span> %
+        </span>
+    </div>
+    <script src="renderer.js"></script>
+</body>
+</html>

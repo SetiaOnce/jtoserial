@@ -1,0 +1,17 @@
+{
+    "wsPort": 8300,
+    "portName": "COM3",
+    "baudRate": 9600,
+    "dataBits": 7,
+    "parity": "none",
+    "stopBits": 1,
+    "regexParser": "(\\d+)(?=[^\\d]+$)",
+  
+    "isDimensi": 0,
+    "mysql_host": "10.12.33.2",
+    "mysql_port": 3306,
+    "mysql_user": "tci",
+    "mysql_password": "Tc1@As3lih#<",
+    "mysql_database": "db_jt25",
+    "timbangan_id": 14
+}
